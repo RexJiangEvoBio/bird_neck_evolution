@@ -1,0 +1,178 @@
+Group_Label	Clade_1	Clade_2	Family	Species	count_C	length_C	length_T	length_S
+Aves	Neoaves	Accipitriformes	Accipitridae	Aquila_sp	12	392.2431194	223.8923843	227.4027265
+Aves	Neoaves	Accipitriformes	Accipitridae	Gypaetus_barbatus	13	796.7096	426.452	448.6257
+Aves	Neoaves	Accipitriformes	Accipitridae	Haliaeetus_albicilla	13	874.554	530.8245	362.3065
+Aves	Neoaves	Accipitriformes	Accipitridae	Hieraaetus_moorei	13	230.9954	145.0467	156.1089
+Aves	Galloanserae	Anseriformes	Anatidae	Anas_platyrhynchos	15	2907.6296	1305.6302	995.67465
+Aves	Galloanserae	Anseriformes	Anatidae	Cygnus_sp	23	1544.064	341.0394	571.7429
+Aves	Galloanserae	Anseriformes	Presbyornithidae	Presbyornis_pervetus	17	1397.398	363.0393	487.4033
+Aves	Neoaves	Apodiformes	Trochilidae	Chlorestes_candida	13	440.7123347	193.0616792	81.98780397
+Aves	Palaeognathae	Apterygiformes	Apterygidae	Apteryx_australis	15	341.7546	173.877	164.3472
+Aves	Neoaves	Cariamiformes	Phorusrhacidae	Llallawavis_scagliai	13	750.6263	251.6562	370.5267
+Aves	Palaeognathae	Casuariiformes	Casuariidae	Casuarius_casuarius	18	258.7404	134.2622	179.8055
+Aves	Neoaves	Charadriiformes	Laridae	Larus_argentatus	14	645.9411	285.8913	209.6115
+Aves	Neoaves	Charadriiformes	Scolopacidae	Calidris_pugnax	15	680.7605	239.6763	224.8755
+Aves	Neoaves	Ciconiiformes	Ciconiidae	Ciconia_ciconia	15	2399.6293	983.9875	511.53104
+Aves	Neoaves	Columbiformes	Columbidae	Columba_livia	12	2115.1898	1053.2085	675.66634
+Aves	Palaeognathae	Dinornithiformes	Dinornithidae	Dinornis_robustus	21	1086.081	306.5084	422.2914
+Aves	Galloanserae	Galliformes	Phasianidae	Gallus_gallus	14	1104.749	455.2876	388.6927
+Aves	Galloanserae	Gastornithiformes	Gastornithidae	Gastornis_giganteus	14	881.1658	379.8195	625.6597
+Aves	Neoaves	Gruiformes	Gruidae	Grus_canadensis	17	689.0191	217.3955	218.8744
+Aves	Neoaves	Gruiformes	Rallidae	Fulica_atra	14	2422.4228	1312.3954	1276.45016
+Aves	Neoaves	Passeriformes	Cardinalidae	Cardinalis_cardinalis	12	448.6684	295.3295	203.2142
+Aves	Neoaves	Passeriformes	Nectariniidae	Cinnyris_chalybeus	13	291.3564	144.9869	106.8504
+Aves	Neoaves	Passeriformes	Turdidae	Catharus_minimus	12	494.7603	306.8223	158.0285
+Aves	Neoaves	Pelecaniformes	Ardeidae	Ardea_purpurea	17	1042.336	231.0059	147.085
+Aves	Neoaves	Pelecaniformes	Pelecanidae	Pelecanus_occidentalis	18	1185.469	222.1708	180.2249
+Aves	Neoaves	Piciformes	Megalaimidae	Psilopogon_sp	12	454.5813816	202.8293449	234.763711
+Aves	Neoaves	Piciformes	Picidae	Dendrocopus_major	13	1184.236	520.6642	412.6112
+Aves	Neoaves	Psittaciformes	Psittaculidae	Agapornis_pullarius	11	392.148	245.1731	99.80982
+Aves	Neoaves	Psittaciformes 	Psittaculidae	Platycercus_elegans	11	591.4667	252.9883	139.4417
+Aves	Neoaves	Pterocliformes	Pteroclidae	Pterocles_quadricintus	13	705.2986	280.6354	361.38622
+Aves	Neoaves	Sphenisciformes	Spheniscidae	Aptenodytes_forsteri	14	529.1951	352.6655	297.5668
+Aves	Neoaves	Sphenisciformes	Spheniscidae	Spheniscus_demersus	13	669.5635336	388.5117949	413.1464631
+Aves	Neoaves	Strigiformes	Strigidae	Athene_noctua	9	429.4691842	201.1738891	175.7754249
+Aves	Neoaves	Strigiformes	Strigidae	Bubo_virginianus	10	312.3864	246.0184	217.2487
+Aves	Palaeognathae	Struthioniformes	Struthionidae	Struthio_camelus	19	909.0781	311.149	369.2438
+Aves	Neoaves	Columbiformes	Columbidae	Raphus_cucullatus	13	778.9129	217.8902	331.4453
+Avialae			Anchiornithidae	Anchiornis_huxleyi	10	305.4705	354.7297	148.6607
+Avialae			Anchiornithidae	Aurornis_xui	10	304.262	429.3064	120.5031
+Avialae			Anchiornithidae	Eosinopteryx_brevipenna	10	358.9563	428.1659	173.9339
+Avialae			Anchiornithidae	Xiaotingia_zhengi	10	266.2739	413.2484	128.7866
+Avialae			Archaeopterygidae	Archaeopteryx_lithographica	10	325.0213	420.6549	149.6429
+Avialae			Avisauridae	Mirarce_eatoni	10	600.5873	714.7559	382.859
+Avialae			Cathayornithidae	Cathayornis_yandica	10	586.2104	778.0519	280.2356
+Avialae			Confuciusornithidae	Confuciusornis_sanctus	10	479.067	732.208	274.1861
+Avialae			Hesperornithidae	Hesperornis_regalis	17	721.945	268.9387	569.0035
+Avialae			Jeholornithidae	Jeholornis_prima	11	290.1135	365.1809	152.7121
+Avialae			Omnivoropterygidae	Sapeornis_chaoyangensis	11	717.2964	818.7711	316.8927
+Ornithischia			Archaeoceratopsidae	Archaeoceratops_oshimai	8	221.0453183	433.4311277	244.1311123
+Ornithischia			Camptosauridae	Camptosaurus_dispar	9	223.7215246	511.2559751	169.6643746
+Ornithischia			Ceratopsidae	Centrosaurus_apertus	6	220.9290564	519.3561748	315.8243183
+Ornithischia			Ceratopsidae	Furcatoceratops_elucidans	6	179.3742919	516.1686848	318.3237346
+Ornithischia			Ceratopsidae	Pachyrhinosaurus_perotorum	6	199.9773285	555.5233505	290.2688409
+Ornithischia			Hadrosauridae	Brachylophosaurus_canadensis	13	264.3868202	492.9077962	227.378539
+Ornithischia			Hadrosauridae	Corythosaurus_casuarius	15	298.807547	476.5597204	222.8990803
+Ornithischia			Hadrosauridae	Edmontosaurus_regalis	12	248.5610683	472.9238417	249.2889889
+Ornithischia			Hadrosauridae	Gryposaurus_monumentensis	11	229.9810077	451.985495	267.3667893
+Ornithischia			Hadrosauridae	Hypacrosaurus_stebingeri	15	284.8196676	466.4463812	254.1967742
+Ornithischia			Hadrosauridae	Lambeosaurus_lambei	15	296.2381904	493.9835852	204.244951
+Ornithischia			Hadrosauridae	Maiasaura_peeblesorum	11	214.7497252	484.4425277	215.2045539
+Ornithischia			Hadrosauridae	Parasaurolophus_walkeri	14	300.0439825	484.4172176	251.1613028
+Ornithischia			Hadrosauridae	Prosaurolophus_maximus	12	250.8569096	482.68477	306.6528982
+Ornithischia			Heterodontosauridae	Heterodontosaurus_tucki	9	213.0615908	341.8672321	161.4094173
+Ornithischia			Huayangosauridae	Huayangosaurus_taibaii	7	227.7451532	561.7777769	187.4886663
+Ornithischia			Hypsilophodontidae	Hypsilophodon_foxii	9	191.501152	353.6193482	158.3982323
+Ornithischia			Iguanodontidae	Iguanodon_bernissartensis	10	256.6945338	444.0088011	168.1814496
+Ornithischia			Leptoceratopsidae	Leptoceratops_gracilis	6	147.9056678	534.2952312	314.5313975
+Ornithischia			Pachycephalosauridae	Stegoceras_validum	8	190.6815931	368.043927	175.2312757
+Ornithischia			Protoceratopsidae	Protoceratops_andrewsi	6	165.8919597	447.4992219	289.2490277
+Ornithischia			Psittacosauridae	Psittacosaurus_sinensis	6	179.9070825	512.3986097	266.3174797
+Ornithischia			Stegosauridae	Kentrosaurus_aethiopicus	11	287.6295655	487.7215069	190.2235527
+Ornithischia			Stegosauridae	Stegosaurus_stenops	14	405.8681855	496.1852339	139.78555
+Ornithischia			Stegosauridae	Tuojiangosaurus_multispinus	11	262.0284191	524.1158015	191.2119243
+Ornithischia			Thescelosauridae	Orodromeus_makelai	9	196.5878535	461.9163824	162.4961538
+Ornithischia			Thescelosauridae	Parksosaurus_warreni	9	197.881951	407.8070668	205.7304061
+Ornithischia			Thescelosauridae	Thescelosaurus_neglectus	8	210.2109502	446.9760326	225.6834066
+Ornithischia				Auroraceratops_rugosus	8	174.1086042	424.3528446	310.8649224
+Ornithischia				Lesothosaurus_diagnosticus	8	226.3857535	394.2002751	153.9415473
+Ornithischia				Ouranosaurus_nigeriensis	11	273.827114	539.9014298	227.6071176
+Sauropodomorpha			Brachiosauridae	Giraffatitan_brancai	13	1056.423	487.9644	135.989
+Sauropodomorpha			Camarasauridae	Camarasaurus_lewisi	12	565.2922	424.0585	139.9035
+Sauropodomorpha			Dicraeosauridae	Amargasaurus_cazaui	12	391.7534	301.7603	145.1689
+Sauropodomorpha			Diplodocidae	Apatosaurus_louisae	15	519.779	275.3516	127.2006
+Sauropodomorpha			Diplodocidae	Diplodocus_carnegii	15	582.3249	373.6612	86.83317
+Sauropodomorpha			Diplodocidae	Galeamopus_pabsti	15	596.9114	266.3683	103.0776
+Sauropodomorpha			Mamenchisauridae	Mamenchisaurus_youngi	19	1110.673	311.6355	124.3101
+Sauropodomorpha			Massospondylidae	Lufengosaurus_huenei	10	446.3745	478.1886	103.8171
+Sauropodomorpha			Plateosauridae	Plateosaurus_trossingensis	10	363.7181	478.359	95.18929
+Sauropodomorpha			Rebbachisauridae	Nigersaurus_taqueti	12	379.7079	383.1116	116.2755
+Sauropodomorpha			Riojasauridae	Riojasaurus_incertus	10	377.7463	445.7554	150.6519
+Sauropodomorpha			Saltasauridae	Saltasaurus_loricatus	13	480.5562	394.6302	178.5385
+Sauropodomorpha				Anchisaurus_polyzelus	9	372.8803	493.554	85.51023
+Sauropodomorpha				Futalognkosaurus_dukei	14	882.3849	344.9139	129.4488
+Sauropodomorpha				Shunosaurus_lii	11	491.0919	476.8143	154.5639
+Theropoda			Abelisauridae	Aucasaurus_garridoi	10	248.6577	372.0554	210.8578
+Theropoda			Abelisauridae	Carnotaurus_sastrei 	10	270.8904	339.6734	232.31014
+Theropoda			Abelisauridae	Majungasaurus_crenatissimus	10	288.1283	403.9504	188.2897
+Theropoda			Allosauridae	Allosaurus_fragilis	10	243.588	358.1205	227.37854
+Theropoda			Alvarezsauridae	Mononykus_olecranus	11	284.2306	426.9955	161.0031
+Theropoda			Caenagnathidae	Anzu_wyliei	11	513.5816	441.8337	284.0158
+Theropoda			Carcharodontosauridae	Acrocanthosaurus_atokensis	10	258.1166	394.2863	203.5534
+Theropoda			Carcharodontosauridae	Giganotosaurus_carolinii	10	222.4083	389.3962	169.66437
+Theropoda			Caudipteridae	Caudipteryx_zoui	12	469.9127	493.8977	330.7748
+Theropoda			Ceratosauridae	Ceratosaurus_nasicornis	10	235.6022	504.0364	237.0232
+Theropoda			Coelophysidae	Coelophysis_bauri	10	390.6805	328.2948	136.2975
+Theropoda			Compsognathidae	Compsognathus_longipes	11	261.2422	334.5577	133.7348
+Theropoda			Compsognathidae	Huaxiagnathus_orientalis	11	236.5599	330.7928	170.1793
+Theropoda			Compsognathidae	Sinosauropteryx_prima	11	252.3202	377.3023	118.0889
+Theropoda			Deinocheiridae	Deinocheirus_mirificus	11	437.6044	581.0053	260.7221
+Theropoda			Dilophosauridae	Dilophosaurus_wetherilli	10	275.504	408.3099	128.26925
+Theropoda			Dromaeosauridae	Bambiraptor_feinbergi	9	251.8268	282.2537	177.4176
+Theropoda			Dromaeosauridae	Deinonychus_antirrhopus	10	260.5907	286.5968	144.9034
+Theropoda			Dromaeosauridae	Microraptor_gui	10	261.5096	318.978	141.5486
+Theropoda			Dromaeosauridae	Sinornithosaurus_millenii	10	279.9051	329.1301	127.4873
+Theropoda			Dromaeosauridae	Velociraptor_mongoliensis	10	327.873	306.7496	191.8567
+Theropoda			Megalosauridae	Eustreptospondylus_oxoniensis	10	220.9723	384.8403	131.85598
+Theropoda			Megalosauridae	Torvosaurus_tanneri	9	202.626	376.3586	212.9413
+Theropoda			Neovenatoridae	Neovenator_salerii	10	213.9473	358.0628	149.0906
+Theropoda			Ornithomimidae	Gallimimus_bullatus	11	510.0351	421.3456	203.9828
+Theropoda			Ornithomimidae	Ornithomimus_edmontonicus	11	426.231	406.5455	188.5975
+Theropoda			Ornithomimidae	Struthiomimus_altus	11	481.5265	396.4004	191.7551
+Theropoda			Oviraptoridae	Corythoraptor_jacobsi	11	608.9054	450.1351	271.0609
+Theropoda			Oviraptoridae	Heyuannia_huangi	13	551.1382	404.6591	370.0622
+Theropoda			Oviraptoridae	Khaan_mckennai	13	567.5555	456.4376	353.5435
+Theropoda			Proceratosauridae	Guanlong_wucaii	10	278.8358	311.4153	162.5208
+Theropoda			Spinosauridae	Suchomimus_tenerensis	10	266.0438	401.497	187.8084
+Theropoda			Therizinosauridae	Falcarius_utahensis	10	529.4065	424.1667	125.22779
+Theropoda			Troodontidae	Jinfengopteryx_elegans	10	322.2643	410.6889	152.3286
+Theropoda			Troodontidae	Sinovenator_changii	9	284.8452	369.1561	119.8541
+Theropoda			Tyrannosauridae	Daspletosaurus_torosus	10	220.9859	336.9396	248.11489
+Theropoda			Tyrannosauridae	Tarbosaurus_bataar	10	185.943	349.5669	235.3593
+Theropoda			Tyrannosauridae	Teratophoneus_curriei	10	241.0309	357.6014	247.7297
+Theropoda			Tyrannosauridae	Tyrannosaurus_rex	10	188.1345	368.6585	231.0498
+Theropoda			Unenlagiidae	Buitreraptor_gonzalezorum	10	314.6945	360.654	112.7874
+Theropoda				Monolophosaurus_jiangi	10	254.97	378.0618	137.8187
+Theropoda				Nanotyrannus_lancensis	10	209.0872	366.2157	170.1881
+Theropoda				Tanycolagreus_topwilsoni	10	212.8268	355.3365	150.5623
+Pterosauria			Pteranodontidae	Pteranodon_longiceps	8	357.3246	183.8591	148.8523
+Pterosauria			Rhamphorhynchidae	Rhamphorhynchus_muensteri	8	248.029	300.2758	164.4384
+Dinosauromorpha				Eoraptor_lunensis	10	239.7076	370.4164	113.1106
+Dinosauromorpha			Herrerasauridae	Herrerasaurus_ischigualastensis	10	260.875	385.5018	122.9187
+Dinosauromorpha				Tawa_hallae	11	347.4388	330.4503	108.1896
+Dinosauromorpha			Silesauridae	Silesaurus_opolensis	10	329.2035	463.527	150.12
+Dinosauromorpha			Silesauridae	Asilisaurus_kongwe	9	271.2041	401.28	130.0615
+Dinosauromorpha				Marasuchus_lilloensis	9	213.122	390.9018	75.00667
+Pseudosuchia			Machimosauridae	Macrospondylus_bollensis	8	171.8527	466.1666	61.13101
+Pseudosuchia			Rauisuchidae	Postosuchus_kirkpatricki	9	181.5811	431.1894	121.062
+Pseudosuchia			Rauisuchidae	Batrachotomus_kupferzellensis	8	191.002	442.4144	144.0139
+Pseudosuchia			Uruguaysuchidae	Araripesuchus_wegeneri	9	209.7541	599.7528	78.63841
+Pseudosuchia			Mahajangasuchidae	Mahajangasuchus_insignis	8	140.9774	476.4859	104.3935
+Pseudosuchia				Leidyosuchus_canadensis	8	192.7318	562.0983	68.46897
+Pseudosuchia			Alligatoridae	Alligator_mississippiensis	9	289.9366	588.727	80.22468
+Lepidosauria			Sphenodontidae	Sphenodon_punctatus	8	275.9367	910.7749	98.23441
+Lepidosauria			Chamaeleonidae	Archaius_tigris	2	114.057	1169.196	94.84725
+Lepidosauria			Gekkonidae	Lygodactylus_heeneni	7	209.8784	731.4456	64.13267
+Mammalia			Adalatheriidae	Adalatherium_hui	7	218.8089	1145.094	227.2972
+Mammalia				Fruitafossor_windscheffeli	7	206.8857	695.9174	257.7072
+Mammalia	Monotremata		Ornithorhynchidae	Ornithorhynchus_anatinus	7	165.06	710.6022	105.5746
+Mammalia	Metatheria		Stagodontidae	Didelphodon_vorax	7	209.6065	684.8714	159.5306
+Mammalia	Metatheria	Dasyuromorphia	Dasyuridae	Sarcophilus_harrisii	7	207.1026	789.6606	122.1475
+Mammalia	Eutheria	Dinocerata	Uintatheriidae	Uintatherium_anceps	7	337.8779	945.9133	136.3121
+Mammalia	Eutheria	Carnivora	Felidae	Smilodon_fatalis	7	370.8671	926.4619	130.9809
+Mammalia	Eutheria	Carnivora	Felidae	Panthera_pardus	7	325.0164	1094.693	109.8954
+Mammalia	Eutheria	Carnivora	Ursidae	Ursus_arctos	7	214.2133	679.8124	103.2473
+Mammalia	Eutheria	Artiodactyla	Bovidae	Bison_bison	7	430.754	931.8873	209.3442
+Mammalia	Eutheria	Artiodactyla	Bovidae	Ovis_canadensis	7	386.0647	798.5576	96.69023
+Mammalia	Eutheria	Artiodactyla	Giraffidae	Giraffa_sp	7	315.3796	238.7052	50.92151
+Mammalia	Eutheria	Artiodactyla	Camelidae	Camelops_hesternus	7	726.6639	866.6026	165.9789
+Mammalia	Eutheria	Perissodactyla	Equidae	Eohippus_angustidens	7	318.3748	1012.742	217.6235
+Mammalia	Eutheria	Perissodactyla	Equidae	Equus_simplicidens	7	525.5426	887.3552	198.0404
+Mammalia	Eutheria	Proboscidea	Elephantidae	Mammuthus_primigenius	7	192.7759	710.8109	137.2953
+Mammalia	Eutheria	Macroscelidea	Macroscelididae	Rhynchocyon_petersi	7	187.4762	693.1224	185.2377
+Mammalia	Eutheria	Primates	Cercopithecidae	Papio_hamadryas	7	191.2724	652.3832	67.94115
+Mammalia	Eutheria	Pilosa	Myrmecophagidae	Tamandua_tetradactyla	7	311.8475	908.6031	256.7431
+Synapsida			Edaphosauridae	Edaphosaurus_pogonias	4	114.8418	798.1394	135.3699
+Synapsida			Gorgonopsidae	Inostrancevia_alexandri	5	218.4019	994.339	181.1215
+Synapsida			Sphenacodontidae	Dimetrodon_grandis	4	143.0767	769.1763	218.2888
+Synapsida			Sphenacodontidae	Sphenacodon_ferox	4	151.7394	639.8758	133.7199
