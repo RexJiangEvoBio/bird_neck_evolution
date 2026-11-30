@@ -10,6 +10,8 @@ phe<-read.csv("phe_Theropoda.csv")
 z=log(phe[,12]);names(z)=phe$Species;trait_name="TL" # Normalized neck length
 z=log(phe[,12]/phe[,6]);names(z)=phe$Species;trait_name="ML" # Mean cervical vertebrae neck length
 
+n_tree=100 # Number of trees generated for each topology
+
 out_ances_list=list()
 for(topology_no in 1:3){
   out_ances_list[[topology_no]]=matrix(0,nrow=n_tree,ncol=12)
