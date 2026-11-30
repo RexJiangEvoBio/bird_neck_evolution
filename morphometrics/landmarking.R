@@ -8,10 +8,8 @@ library(borealis)
 library(ggplot2)
 library(viridis)
 
-setwd("/Users/rexjiang/Desktop/segmentation/morphometrics/")
-
-group="Theropoda"
-sp="Dendrocopus_major"
+group="" # The name of a taxonomic group (should also be the name of the folder that contains the species' image
+sp="" # The species
 
 image_file=paste("image_all/",group,"/",sp,".jpg",sep="")
 shapes_file=paste("shapes_all/",sp,".txt",sep="")
