@@ -1,12 +1,14 @@
-setwd("/Users/rexjiang/Desktop/segmentation/dino_tree")
+# Perform ancestral state reconstruction using RRphylo
 
 library(ape)
 library(phytools)
 library(RRphylo) # node.paths will be masked from phytools
 
+# Read phenotypic data
 phe<-read.csv("phe_Theropoda.csv")
-z=log(phe[,12]);names(z)=phe$Species;trait_name="TL"
-#z=log(phe[,12]/phe[,6]);names(z)=phe$Species;trait_name="ML"
+# Run either of the next 2 lines
+z=log(phe[,12]);names(z)=phe$Species;trait_name="TL" # Normalized neck length
+z=log(phe[,12]/phe[,6]);names(z)=phe$Species;trait_name="ML" # Mean cervical vertebrae neck length
 
 out_ances_list=list()
 for(topology_no in 1:3){
@@ -52,7 +54,7 @@ colnames(out_ances_mat)=c("topology_no","tree_no","Aves","Euornithes","Ornithoth
 write.table(out_ances_mat,file=paste("out_RRphylo_aces_",trait_name,".txt",sep=""),sep="\t")
 
 # Plot
-trait_name="TL"
+trait_name="TL" # Choose the trait to plot (TL or ML)
 d <- read.table(paste("out_RRphylo_aces_",trait_name,".txt",sep=""),sep="\t")
 topology_no=1
 d_sub=d[which(d$topology_no==topology_no),]
