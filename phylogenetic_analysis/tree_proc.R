@@ -1,6 +1,5 @@
 # Get dated dinosaur phylogenetic trees
-
-setwd("/Users/rexjiang/Desktop/segmentation/dino_tree")
+# Need the tree files in the working directory (crown bird tree and topology of fossil taxa tree)
 
 library(ape)
 tree_crown <- read.tree("tree_crown_bird.nwk") # Read crown bird tree
