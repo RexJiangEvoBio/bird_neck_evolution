@@ -1,53 +1,15 @@
-# Perform basic phylogenetic analysis using random dated trees
+# Perform ancestral state reconstruction using fastAnc
+
 library(phytools)
 
-setwd("/Users/rexjiang/Desktop/segmentation/dino_tree")
-
+# Read phenotypic data
 phe<-read.csv("phe_Theropoda.csv")
+# Run either of the next 2 lines
 z=log(phe[,12]);names(z)=phe$Species;trait_name="TL"
-#z=log(phe[,12]/phe[,6]);names(z)=phe$Species;trait_name="ML"
+z=log(phe[,12]/phe[,6]);names(z)=phe$Species;trait_name="ML"
 
-n_tree=100 # Number of trees to generate for each topology
+n_tree=100 # Number of trees generated for each topology
 
-# Fit BM and OU models using fitContinuous()
-library(geiger)
-out_list=list()
-for(topology_no in 1:3){
-  out_list[[topology_no]]=matrix(0,nrow=n_tree,ncol=9)
-  out_list[[topology_no]][,1]=topology_no
-  for(i in 1:n_tree){
-    out_list[[topology_no]][i,2]=i
-    tree <- read.tree(paste("./tree_dated_rand_",topology_no,"/tree_theropod_dated_",i,".tre",sep=""))
-    
-    # Fit BM
-    fit_BM <- fitContinuous(tree,z,model="BM")
-    out_list[[topology_no]][i,3]=fit_BM$opt$aicc
-    out_list[[topology_no]][i,4]=fit_BM$opt$z0
-    out_list[[topology_no]][i,5]=fit_BM$opt$sigsq
-    
-    # Fit OU
-    fit_OU <- fitContinuous(tree,z,model="OU")
-    out_list[[topology_no]][i,6]=fit_OU$opt$aicc
-    out_list[[topology_no]][i,7]=fit_OU$opt$z0
-    out_list[[topology_no]][i,8]=fit_OU$opt$sigsq
-    out_list[[topology_no]][i,9]=fit_OU$opt$alpha
-  }
-}
-
-# Output data matrix
-out_mat=out_list[[1]]
-for(topology_no in 2:3){
-  out_mat=rbind(out_mat,out_list[[topology_no]])
-}
-colnames(out_mat)=c("topology_no","tree_no","BM_AICc","BM_z0","BM_sigmasq","OU_AICc","OU_z0","OU_sigmasq","OU_alpha")
-write.table(out_mat,file=paste("out_fitContinuous_",trait_name,".txt",sep=""),sep="\t")
-
-# Check output
-d <- read.table(paste("out_fitContinuous_",trait_name,".txt",sep=""),sep="\t")
-hist(d$BM_AICc-d$OU_AICc)
-hist(exp(d$BM_z0))
-
-# Ancestral state reconstruction under BM
 out_ances_list=list()
 for(topology_no in 1:3){
   out_ances_list[[topology_no]]=matrix(0,nrow=n_tree,ncol=12)
@@ -92,7 +54,7 @@ colnames(out_ances_mat)=c("topology_no","tree_no","Aves","Euornithes","Ornithoth
 write.table(out_ances_mat,file=paste("out_fastAnc_",trait_name,".txt",sep=""),sep="\t")
 
 # Plot
-trait_name="TL"
+trait_name="TL" # Choose the trait to plot (TL or ML)
 d <- read.table(paste("out_fastAnc_",trait_name,".txt",sep=""),sep="\t")
 topology_no=1
 d_sub=d[which(d$topology_no==topology_no),]
