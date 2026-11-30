@@ -2,8 +2,6 @@
 
 library(ggplot2)
 
-setwd("/Users/rexjiang/Desktop/segmentation/morphometrics")
-
 # Data file containing dinosaurs (atlas not included in count)
 d<-read.table("data_dino.txt",sep="\t",header=TRUE)
 
@@ -48,7 +46,7 @@ ggsave("./plot/plot_dino_TL.pdf",plot=g_tl,width=5,height=6)
 ggsave("./plot/plot_dino_count.pdf",plot=g_n,width=5,height=6)
 ggsave("./plot/plot_dino_ML.pdf",plot=g_ml,width=5,height=6)
 
-# Read data files containing dinosaurs and non-dinosaur taxa
+# Read data files containing dinosaurs and non-dinosaur taxa (atlas included in count)
 d<-read.table("data_mix.txt",sep="\t",header=TRUE)
 d$Group_Label=factor(d$Group_Label,
                      levels=c(
