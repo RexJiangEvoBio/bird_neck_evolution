@@ -1,3 +1,5 @@
+This repository contains data and code related to the manuscript titled "Selection for Extreme Neck Elongation in Crown Birds" (https://doi.org/10.64898/2026.10.19.760280).
+
 # supplementary_data
 Supplementary data files (Data S1-S4) referred to in the manuscript.
 
